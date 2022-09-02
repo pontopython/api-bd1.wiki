@@ -2,7 +2,7 @@ Welcome to the api-bd1 wiki!
 
 Backlog da SPRINT 1
 
-**CRIAR CADASTRO **
+**CRIAR CADASTRO**
 
 -Criar tela do menu principal 
 
