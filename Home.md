@@ -3,9 +3,13 @@ Welcome to the api-bd1 wiki!
 Backlog da SPRINT 1
 
 CRIAR CADASTRO 
+
 Criar tela do menu principal 
+
 --Formulário de cadastro
+
 --Validar os itens do cadastro 
+
 --Tela de Confirmar o cadastro 
 --Salvar informações do cadastro em arquivo txt
 --Listar os usuários (nome e ID) 
