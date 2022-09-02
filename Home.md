@@ -2,7 +2,7 @@ Welcome to the api-bd1 wiki!
 
 Backlog da SPRINT 1
 
-CRIAR CADASTRO 
+**CRIAR CADASTRO **
 
 -Criar tela do menu principal 
 
@@ -18,7 +18,7 @@ CRIAR CADASTRO
 
 -Detalhar um usuário específico 
 
-LOGAR NA MINHA CONTA CRIADA
+**LOGAR NA MINHA CONTA CRIADA**
 
 -Formulário de login 
 
@@ -36,7 +36,7 @@ LOGAR NA MINHA CONTA CRIADA
 
 -Salvar senha de maneira segura (hash)
 
-CRIAÇÃO DE TIMES
+**CRIAÇÃO DE TIMES**
 
 -Tela inicial com opção criação de time
 
