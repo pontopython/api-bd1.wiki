@@ -2,8 +2,10 @@
 <h1 align="center">Sprint 1: 29/08/2022 a 18/09/2022</h1>
 
 <p align="center">
-    <a href="#objetivos">Objetivos da sprint</a> |
-    <a href="#entregas">Entregas</a>  
+    <a href="#objetivos">Objetivos da Sprint</a> |
+    <a href="#entregas">Entregas</a>             |
+    <a href="#metricas">Métricas de desempenho</a> |
+    <a href="#tecnologias">Tecnologias utilizadas</a>   
 </p>
 
 <span id="objetivos">
@@ -26,6 +28,13 @@ Este requisito visa o login do usuário previamente cadastrado para acessar o si
 
 ### Criação de times 
 Este requisito visa a criação de times que serão usados para agrupar os usuários em um time, onde será feito a avaliação. 
+
+<span id="metricas">
+
+## :chart_with_upwards_trend: Métricas de desempenho
+![WhatsApp Image 2022-09-18 at 20 04 52](https://user-images.githubusercontent.com/108769169/190932688-068d5e0a-55d5-4d76-8237-97675060e6c4.jpeg)
+
+<span id="tecnologias">
 
 ## :computer: Tecnologias utilizadas
 <div>
