@@ -1,12 +1,4 @@
-<span id="topo">
 <h1 align="center">Sprint 2: 19/09/2022 a 09/10/2022</h1>
-
-<p align="center">
-    <a href="#objetivos">Objetivos da sprint</a> |
-    <a href="#entregas">Entregas</a>  
-</p>
-
-<span id="objetivos">
 
 ## :dart: Objetivos da Sprint
 Os requisitos entregues nesta sprint são:
@@ -26,5 +18,3 @@ Este requisito visa a criação do sistema de avaliação, que é imprescindíve
 
 ### Restrições e permissões dos usuários
 Este requisito visa a restrição dos usuários, para que somente aqueles que tenham um maior acesso no sistema possam acessar todas as informações contidas nas avaliações.
-
-→ [Voltar ao topo](#topo)
