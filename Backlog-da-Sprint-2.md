@@ -18,3 +18,12 @@ Este requisito visa a criação do sistema de avaliação, que é imprescindíve
 
 ### Restrições e permissões dos usuários
 Este requisito visa a restrição dos usuários, para que somente aqueles que tenham um maior acesso no sistema possam acessar todas as informações contidas nas avaliações.
+
+## :computer: Tecnologias utilizadas
+<div>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" target="_blank"></a>
+  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white"></a> 
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a> 
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" target="_blank"></a>  
+  <img src="https://img.shields.io/badge/Microsoft_Teams-6264A7?style=for-the-badge&logo=microsoft-teams&logoColor=white"></a> 
+</div>
