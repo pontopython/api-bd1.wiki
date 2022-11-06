@@ -23,6 +23,8 @@ Os requisitos entregues nesta sprint são:
 
 - **Funcionalidade Time**
 
+![Funcionalidades novas - turmas, sprints, avaliacoes](https://user-images.githubusercontent.com/108769169/200195195-0fe03676-cb98-49e7-b160-602f2b136fba.gif)
+
 ## :chart_with_upwards_trend: Métricas de desempenho
 
 ## :computer: Tecnologias utilizadas
