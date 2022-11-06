@@ -2,13 +2,28 @@
 
 # :dart: Objetivos da Sprint
 Os requisitos entregues nesta sprint são:
+- **Funcionalidade Turma – ADM**
+- **Funcionalidade Sprints - Líder de Turma/ADM**
+- **Conta ADM**
+- **Correções:**
+	- Funcionalidade Usuário
+	- Funcionalidade Time
 
+## :heavy_check_mark: Entregas
 
-<span id="entregas">
+### Funcionalidade Turma – ADM
 
-# :heavy_check_mark: Entregas
+### Funcionalidade Sprints - Líder de Turma/ADM
 
-# :chart_with_upwards_trend: Métricas de desempenho
+### Conta ADM
+
+### Correções:
+
+- **Funcionalidade Usuário**
+
+- **Funcionalidade Time**
+
+## :chart_with_upwards_trend: Métricas de desempenho
 
 ## :computer: Tecnologias utilizadas
 <div>
