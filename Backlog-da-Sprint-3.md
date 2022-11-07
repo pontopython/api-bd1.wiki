@@ -12,10 +12,13 @@ Os requisitos entregues nesta sprint são:
 ## :heavy_check_mark: Entregas
 
 ### Funcionalidade Turma – ADM
+Este requisito visa a criação da funcionalidade de criar turmas pelo ADM.
 
 ### Funcionalidade Sprints - Líder de Turma/ADM
+Este requisito visa a criação das sprints pelo Líder de Turma e ADM.
 
 ### Conta ADM
+Este requisito visa a criação da conta do ADM.
 
 ### Correções:
 
