@@ -2,7 +2,8 @@
 
 # :dart: Objetivos da Sprint
 Os requisitos entregues nesta sprint são:
-
+- Visualizações/Dashboards
+- Finalização da API
 
 <span id="entregas">
 
