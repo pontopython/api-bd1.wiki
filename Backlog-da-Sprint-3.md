@@ -26,6 +26,7 @@ Os requisitos entregues nesta sprint são:
 ![Funcionalidades novas - turmas, sprints, avaliacoes](https://user-images.githubusercontent.com/108769169/200195195-0fe03676-cb98-49e7-b160-602f2b136fba.gif)
 
 ## :chart_with_upwards_trend: Métricas de desempenho
+![WhatsApp Image 2022-11-06 at 21 48 41](https://user-images.githubusercontent.com/108769169/200205636-5c5daa3a-34b9-4d5c-b1af-874f8a1e084f.jpeg)
 
 ## :computer: Tecnologias utilizadas
 <div>
