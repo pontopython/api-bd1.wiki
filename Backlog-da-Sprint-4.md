@@ -9,6 +9,15 @@ Os requisitos entregues nesta sprint são:
 
 # :heavy_check_mark: Entregas
 
+### Visualizações/Dashboards
+
+Esse requisito visa uma melhor visualização das informações referentes às turmas, times, usuários, sprints e avaliações.
+
+### Finalização da API
+
+Esse requisito visa a finalização do Sistema de Avaliação 360º em parceria com a instituição fictícia PBLTex, iniciado na sprint 1.
+
+
 # :chart_with_upwards_trend: Métricas de desempenho
 
 ## :computer: Tecnologias utilizadas
