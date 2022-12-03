@@ -17,6 +17,11 @@ Esse requisito visa uma melhor visualização das informações referentes às t
 
 Esse requisito visa a finalização do Sistema de Avaliação 360º em parceria com a instituição fictícia PBLTex, iniciado na sprint 1.
 
+![1](https://user-images.githubusercontent.com/107525483/205411003-6704205d-bafd-4c80-8d29-21618b9c65fe.gif)
+
+![2](https://user-images.githubusercontent.com/107525483/205414084-5cf259b7-43f6-4752-948b-4e938024aacd.gif)
+
+![3](https://user-images.githubusercontent.com/107525483/205414095-301e6777-9ac8-44a9-8b0b-21646ba44be2.gif)
 
 # :chart_with_upwards_trend: Métricas de desempenho
 
