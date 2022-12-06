@@ -24,6 +24,8 @@ Esse requisito visa a finalização do Sistema de Avaliação 360º em parceria 
 ![3](https://user-images.githubusercontent.com/107525483/205414095-301e6777-9ac8-44a9-8b0b-21646ba44be2.gif)
 
 # :chart_with_upwards_trend: Métricas de desempenho
+![Imagem do WhatsApp de 2022-12-04 à(s) 14 14 05](https://user-images.githubusercontent.com/108769169/206018875-1f6ac1d2-a018-43e5-8354-804dbfcc6b8c.jpg)
+
 
 ## :computer: Tecnologias utilizadas
 <div>
